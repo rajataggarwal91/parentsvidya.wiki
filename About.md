@@ -12,7 +12,7 @@ We would have some short term target and long term target. In the long run, we w
 
 **How do I start?  - Very very important question**
 1. You need to start form your home.  Once you have got their "yes", take a proper appointment of their time. Bring a laptop and 
-smartphone with you and take the first session - See here
+smartphone with you and take the first session - https://1drv.ms/f/s!AoCWcsHO212Pg95xg-2S75vbvbin7w
 You can use the home internet via wifi and tether from you own phone. ParentsVidya will pay for your internet expenses. Take your job professionally and be on time. Be respectful and patient. Remember it is only natural that they will take time to learn. Don't rush if they don't understand. Learning one thing properly is better than learning a lot of things vaguely.
 
 **Questions on funding?**
